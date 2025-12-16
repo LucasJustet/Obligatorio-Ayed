@@ -1,5 +1,5 @@
 <?php
-require_once '../clases/Categoria.php'; // Asegúrate de que la ruta sea correcta
+require_once __DIR__ . '../clases/Categoria.php'; // Asegúrate de que la ruta sea correcta
 
 class CategoriaController {
 
