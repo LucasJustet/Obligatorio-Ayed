@@ -1,7 +1,5 @@
 <?php
-// vistas/listarCategoria.php
 
-// Usamos el método del controlador para obtener la cantidad total de nodos (raíces + descendientes)
 $totalCategorias = CategoriaController::contarTotalCategorias();
 $raices = CategoriaController::listarRaices();
 
@@ -22,15 +20,13 @@ $raices = CategoriaController::listarRaices();
             
             <?php 
             /**
-             * Función recursiva auxiliar para mostrar un nodo del árbol con sus acciones.
-             * Esta función reemplaza la lógica de la tabla plana de Proveedores.
              * * @param Categoria $nodo El nodo actual a renderizar.
              * @param int $nivel La profundidad del nodo (0 = raíz).
              */
             function mostrarNodoConAcciones($nodo, $nivel = 0) {
-                // Cálculo de la indentación visual
-                $indent = $nivel * 25; // 25px por nivel
-                $color = $nivel === 0 ? '#1b5e20' : '#455a64'; // Color más oscuro para raíces
+               
+                $indent = $nivel * 25; 
+                $color = $nivel === 0 ? '#1b5e20' : '#455a64'; 
                 $weight = $nivel === 0 ? '600' : '400';
                 $background = $nivel % 2 === 0 ? '#fff' : '#f7f7f7';
 
